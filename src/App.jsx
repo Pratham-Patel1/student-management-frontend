@@ -7,7 +7,7 @@ import "./App.css";
 // API CONFIGURATION
 // ========================================
 
-const API_URL ="https://student-management-backend-qadx.onrender.com/students";
+const API_URL = "https://student-management-backend-49m8.onrender.com/students";
 
 const emptyForm = {
   id: "",
