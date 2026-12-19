@@ -7,7 +7,7 @@ import "./App.css";
 // API CONFIGURATION
 // ========================================
 
-const API_URL = "http://127.0.0.1:8000/students";
+const API_URL ="https://student-management-backend-qadx.onrender.com/students";
 
 const emptyForm = {
   id: "",
